@@ -2,8 +2,8 @@
 
 - The Mission
 - [[Style Guide|Style Guide]]
-- [Code Review Process](Code Review Process)
-- [Version Control Process](Version Control Process)
+- [[Code Review Process|Code Review Process]]
+- [[Version Control Process|Version Control Process]]
 
 * * *
 
