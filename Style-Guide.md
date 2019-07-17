@@ -16,8 +16,8 @@
         - Testing
             + Functional Testing
             + Unit Tests
-- [Code Review Process](Code Review Process)
-- [Version Control Process](Version Control Process)
+- [[Code Review Process|Code Review Process]]
+- [[Version Control Process|Version Control Process]]
 
 * * *
 
