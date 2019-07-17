@@ -1,8 +1,8 @@
 # Contents of the Wiki
 
-- [The Mission](Home)
-- [Style Guide](Style Guide)
-- [Code Review Process](Code Review Process)
+- [[The Mission|Home]]
+- [[Style Guide|Style Guide]]
+- [[Code Review Process|Code Review Process]]
 - Version Control Process
 
 * * *
@@ -42,11 +42,11 @@ When starting work for the day, remember to update local work environments appro
 
 ## *Code Review*
 
-Code review should happen on a daily basis for anyone who is actively developing features for company or customer code. It doesn’t have to be long, but feature code should have a second pair of eyes on it at a minimum. Code reviews should happen in the form of Pull Requests. Additional details can be found in the [Code Review Guide](Code Review Process).
+Code review should happen on a daily basis for anyone who is actively developing features for company or customer code. It doesn’t have to be long, but feature code should have a second pair of eyes on it at a minimum. Code reviews should happen in the form of Pull Requests. Additional details can be found in the [[Code Review Guide|Code Review Process]].
 
 ## *Commits*
 
-Each individual commit should be as atomic as possible, able to be rebased or reverted freely. Commit titles and descriptions should follow conventions as outlined in the [Code Review Guide](Code Review Process).
+Each individual commit should be as atomic as possible, able to be rebased or reverted freely. Commit titles and descriptions should follow conventions as outlined in the [[Code Review Guide|Code Review Process]].
 
 ## *Pull Requests*
 
