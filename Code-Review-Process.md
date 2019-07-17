@@ -1,7 +1,7 @@
 # Contents of the Wiki
 
-- [The Mission](Home)
-- [Style Guide](Style Guide)
+- [[The Mission|Home]]
+- [[Style Guide|Style Guide]]
 - Code Review Process
     - Attitudes
     - The Process
@@ -9,7 +9,7 @@
         - Getting Code Reviewed
         - Reviewing Code
         - Receiving Feedback
-- [Version Control Process](Version Control Process)
+- [[Version Control Process|Version Control Process]]
 
 * * *
 
